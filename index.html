@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Race Intelligence</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #101014;
+            color: white;
+        }
+
+        nav {
+            background: #18181f;
+            padding: 22px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            border-bottom: 3px solid #e10600;
+        }
+
+        .logo {
+            color: #ff302b;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #ff302b;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+            background: linear-gradient(135deg, #101014, #500707);
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            color: #dddddd;
+            font-size: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #e10600;
+            color: white;
+            padding: 14px 25px;
+            margin: 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #b90500;
+        }
+
+        section {
+            padding: 40px 5%;
+        }
+
+        h2 {
+            border-left: 5px solid #e10600;
+            padding-left: 15px;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            flex: 1 1 200px;
+            background: #202027;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            border-top: 3px solid #e10600;
+        }
+
+        .card h3 {
+            color: #ff302b;
+            font-size: 30px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 1000px;
+            border: none;
+            border-radius: 10px;
+            background: white;
+        }
+
+        footer {
+            background: #18181f;
+            text-align: center;
+            padding: 25px;
+            color: #cccccc;
+            border-top: 2px solid #e10600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">F1 RACE INTELLIGENCE</div>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#story">Story</a>
+            <a href="#about">About</a>
+            <a href="#resources">Resources</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <h1>Formula 1 Race Intelligence</h1>
+        <p>Championship Performance &amp; Insights</p>
+        <p>2010–2026 | Interactive Tableau Analytics</p>
+        <a class="btn" href="#dashboard">Explore Dashboard</a>
+        <a class="btn" href="#story">View Story</a>
+    </header>
+
+    <section>
+        <div class="cards">
+            <div class="card">
+                <h3>17</h3>
+                <p>Season Labels</p>
+            </div>
+            <div class="card">
+                <h3>F1</h3>
+                <p>Championship Analysis</p>
+            </div>
+            <div class="card">
+                <h3>Tableau</h3>
+                <p>Interactive Visualization</p>
+            </div>
+            <div class="card">
+                <h3>2010–2026</h3>
+                <p>Analysis Period</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="dashboard">
+        <h2>Interactive F1 Dashboard</h2>
+        <p>Explore driver performance, championship points,
+            wins, podiums and season-wise trends.</p>
+
+        <iframe title="F1 Interactive Dashboard"
+            src="https://public.tableau.com/views/f1racenew/Dashboard1?:embed=yes&:showVizHome=no" allowfullscreen>
+        </iframe>
+
+        <a class="btn" target="_blank" rel="noopener noreferrer"
+            href="https://public.tableau.com/app/profile/vranda.soni/viz/f1racenew/Dashboard1">
+            Open Dashboard in Tableau
+        </a>
+    </section>
+
+    <section id="story">
+        <h2>F1 Race Intelligence Story</h2>
+        <p>Explore championship insights through visual storytelling.</p>
+
+        <iframe title="F1 Tableau Story"
+            src="https://public.tableau.com/views/f1racenew/F1RaceIntelligenceStory?:embed=yes&:showVizHome=no"
+            loading="lazy" allowfullscreen>
+        </iframe>
+
+        <a class="btn" target="_blank" rel="noopener noreferrer"
+            href="https://public.tableau.com/app/profile/vranda.soni/viz/f1racenew/F1RaceIntelligenceStory">
+            Open Story in Tableau
+        </a>
+    </section>
+
+    <section id="about">
+        <h2>About the Project</h2>
+        <p>
+            Formula 1 Race Intelligence is a data analytics
+            capstone project designed to explore driver
+            performance, team comparisons, championship
+            points, wins and podium achievements using Tableau.
+        </p>
+
+        <p>
+            The project combines interactive visualizations,
+            historical trends and data storytelling to present
+            meaningful insights from the project dataset.
+        </p>
+
+        <p>Technology: Tableau Public, HTML, CSS and GitHub.</p>
+    </section>
+
+    <section id="resources">
+        <h2>Project Resources</h2>
+
+        <a class="btn" target="_blank" rel="noopener noreferrer"
+            href="https://github.com/vranda-soni/F1-Championship-Performance-Insights-2010-2026">
+            GitHub Repository
+        </a>
+
+        <a class="btn" target="_blank" rel="noopener noreferrer"
+            href="https://drive.google.com/file/d/10fEt5IfylePF7Ijh7Jgxnx4ZoY_Kuzdr/view?usp=drive_link">
+            Watch Demo Video
+        </a>
+    </section>
+
+    <footer>
+        <p>Formula 1 Race Intelligence | Capstone Project 2026</p>
+        <p>Developed by Vranda Soni</p>
+    </footer>
+
+</body>
+
+</html>
