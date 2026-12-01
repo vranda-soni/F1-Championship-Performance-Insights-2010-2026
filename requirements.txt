@@ -1,0 +1,23 @@
+F1 Championship Performance & Insights (2010–2026)
+
+Project requirements
+
+-   Tableau Desktop or Tableau Public for opening and editing the
+    Tableau workbook.
+-   Microsoft Excel or a compatible spreadsheet application for the XLSX
+    dataset.
+-   A modern web browser (Chrome, Edge or Firefox) for the dashboard and
+    project website.
+-   Internet access for Tableau Public, GitHub Pages and the Google
+    Drive demonstration video.
+-   GitHub account with repository write access for maintaining project
+    files.
+-   PDF reader and a DOCX-compatible application for project
+    documentation.
+
+Project inputs: F1 racing dataset, Tableau dashboard and story, HTML
+website, project documentation and demonstration video.
+
+This is a Tableau and HTML project requirements list, not a Python pip
+dependency manifest. No Python package versions are specified because
+Python dependencies have not been established.
